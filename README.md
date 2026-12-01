@@ -11,6 +11,8 @@ en/    İngilizce: code, tools, notes (English: code, tools, notes)
 İlk kodlar metin yardımcıları, temel veri yapıları ve bir loglayıcı olacak. (The first code will be string helpers, the basic data structures and a logger.)
 Hazırlanıyor, içerik önümüzdeki haftalarda eklenecek. (Work in progress, content will be added over the coming weeks.)
 
+İlk araç [tckn](tr/araclar/tckn/): T.C. Kimlik numaralarını doğrulayan ve test verisi için geçerli numara üreten bir komut satırı aracı. (The first tool, [tckn](en/tools/tckn/), checks T.C. Kimlik numbers and generates valid ones for test data.)
+
 Katkı kuralları: [Türkçe](tr/KATKI.md) · [English](en/CONTRIBUTING.md) (Contributing guide)
 
 Lisans: MIT, [LICENSE](LICENSE). (License: MIT.)
