@@ -16,8 +16,9 @@ bildirimleri, düzeltmeler ve yeni yardımcılar memnuniyetle karşılanır.
    make example     # örnekleri derler ve çalıştırır
    ```
 
-3. Public bir fonksiyon ekler ya da değiştirirseniz modülün README'sini
-   ve `docs/tr` ile `docs/en` altındaki sayfalarını güncelleyin.
+3. Her değişiklik iki ağaca da girer: `en/code` (İngilizce yorumlar) ve
+   `tr/kodlar` (aynı kod, Türkçe yorumlarla). Public bir fonksiyon ekler ya da
+   değiştirirseniz modülün README'sini ikisinde de güncelleyin.
 
 ## Kod stili
 

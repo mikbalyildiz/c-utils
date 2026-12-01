@@ -1,11 +1,16 @@
 # c-utils
 
-Projeden projeye tekrar tekrar yazdığım C kodlarını tek yerde topluyorum. (The C code I kept rewriting from project to project, collected in one place.)
-İçinde metin yardımcıları, temel veri yapıları ve bir loglayıcı olacak. (It will contain string helpers, the basic data structures and a logger.)
-Saf C99 ile yazılıyor ve hiçbir bağımlılığı yok. (It is plain C99 with no dependencies.)
+C diliyle ilgili kod, araç ve bilgileri tek yerde topladığım depo. (A repository where I collect C code, tools and knowledge in one place.)
+Her şeyin bir Türkçe bir de İngilizce hali var. (Everything comes in both Turkish and English.)
 
-Hazırlanıyor, modüller birkaç hafta içinde eklenecek. (Work in progress, the modules will be added over the next few weeks.)
+```
+tr/    Türkçe: kodlar, araclar, notlar (Turkish: code, tools, notes)
+en/    İngilizce: code, tools, notes (English: code, tools, notes)
+```
 
-Katkı kuralları: [Türkçe](docs/tr/CONTRIBUTING.md) · [English](docs/en/CONTRIBUTING.md) (Contributing guide)
+İlk kodlar metin yardımcıları, temel veri yapıları ve bir loglayıcı olacak. (The first code will be string helpers, the basic data structures and a logger.)
+Hazırlanıyor, içerik önümüzdeki haftalarda eklenecek. (Work in progress, content will be added over the coming weeks.)
+
+Katkı kuralları: [Türkçe](tr/KATKI.md) · [English](en/CONTRIBUTING.md) (Contributing guide)
 
 Lisans: MIT, [LICENSE](LICENSE). (License: MIT.)
